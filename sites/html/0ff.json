@@ -66,6 +66,10 @@
           "selector": "a[href*=\"details.php?id=\"]",
           "attribute": "href"
         },
+        "poster": {
+          "selector": "img[data-orig]",
+          "attribute": "data-orig"
+        },
         "download": {
           "selector": "a[href*=\"download.php?id=\"]",
           "attribute": "href"
@@ -113,13 +117,15 @@
           }
         },
         "free_deadline": {
-          "selector": "td:nth-child(2) font span[title]",
-          "attribute": "title",
-          "optional": true
+          "selector": "font[color] > span[title]",
+          "attribute": "title"
         },
         "tags": {
-          "selector": "td:nth-child(2) > table.torrentname > tr > td:nth-child(1) > span",
-          "optional": true
+          "selector": "td:nth-child(2) > table.torrentname > tr > td:nth-child(1) > span"
+        },
+        "subject": {
+          "selector": "td.embedded:nth-child(2) > div > div[style] > span",
+          "contents": -1
         },
         "description": {
           "selector": "td:nth-child(2) > table.torrentname > tr > td:nth-child(1)",
